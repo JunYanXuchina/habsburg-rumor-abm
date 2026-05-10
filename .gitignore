@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sensitive: API keys
+.env
+*.key
+
+# Experiment logs and original unsanitized data
+实验日志/
+agents_data/health_initial_data.json
+*.md
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python notebook checkpoints
+.ipynb_checkpoints/
+
+# Torch / model caches
+.cache/

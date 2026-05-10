@@ -1,0 +1,242 @@
+{
+    "0": {
+        "agent_name": "Agent_0",
+        "agent_age": "18",
+        "agent_job": "Policeman",
+        "agent_traits": "Ambitious",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "1": {
+        "agent_name": "Agent_1",
+        "agent_age": "48",
+        "agent_job": "Teacher",
+        "agent_traits": "Calm, Brave",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "2"
+    },
+    "2": {
+        "agent_name": "Agent_2",
+        "agent_age": "22",
+        "agent_job": "Waiter",
+        "agent_traits": "Gregarious",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    },
+    "3": {
+        "agent_name": "Agent_3",
+        "agent_age": "35",
+        "agent_job": "Software Developer",
+        "agent_traits": "Analytical, Persistent",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "4": {
+        "agent_name": "Agent_4",
+        "agent_age": "27",
+        "agent_job": "Graphic Designer",
+        "agent_traits": "Creative, Detail-oriented",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "3"
+    },
+    "5": {
+        "agent_name": "Agent_5",
+        "agent_age": "44",
+        "agent_job": "Doctor",
+        "agent_traits": "Empathetic, Resilient",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "6": {
+        "agent_name": "Agent_6",
+        "agent_age": "31",
+        "agent_job": "Journalist",
+        "agent_traits": "Inquisitive, Bold",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    },
+    "7": {
+        "agent_name": "Agent_7",
+        "agent_age": "40",
+        "agent_job": "Chef",
+        "agent_traits": "Innovative, Patient",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    },
+    "8": {
+        "agent_name": "Agent_8",
+        "agent_age": "24",
+        "agent_job": "Flight Attendant",
+        "agent_traits": "Sociable, Energetic",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "9": {
+        "agent_name": "Agent_9",
+        "agent_age": "50",
+        "agent_job": "Engineer",
+        "agent_traits": "Practical, Methodical",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "2"
+    },
+    "10": {
+        "agent_name": "Agent_10",
+        "agent_age": "29",
+        "agent_job": "Architect",
+        "agent_traits": "Creative, Visionary",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "11": {
+        "agent_name": "Agent_11",
+        "agent_age": "34",
+        "agent_job": "Pilot",
+        "agent_traits": "Disciplined, Calm",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "2"
+    },
+    "12": {
+        "agent_name": "Agent_12",
+        "agent_age": "21",
+        "agent_job": "Student",
+        "agent_traits": "Curious, Ambitious",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "13": {
+        "agent_name": "Agent_13",
+        "agent_age": "46",
+        "agent_job": "Lawyer",
+        "agent_traits": "Analytical, Assertive",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    },
+    "14": {
+        "agent_name": "Agent_14",
+        "agent_age": "32",
+        "agent_job": "Pharmacist",
+        "agent_traits": "Patient, Detail-oriented",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "2"
+    },
+    "15": {
+        "agent_name": "Agent_15",
+        "agent_age": "55",
+        "agent_job": "Retired",
+        "agent_traits": "Wise, Reflective",
+        "agent_rumors_acc": "1",
+        "agent_rumors_spread": "1"
+    },
+    "16": {
+        "agent_name": "Agent_16",
+        "agent_age": "26",
+        "agent_job": "Photographer",
+        "agent_traits": "Artistic, Observant",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "3"
+    },
+    "17": {
+        "agent_name": "Agent_17",
+        "agent_age": "39",
+        "agent_job": "Paramedic",
+        "agent_traits": "Courageous, Compassionate",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "2"
+    },
+    "18": {
+        "agent_name": "Agent_18",
+        "agent_age": "28",
+        "agent_job": "Data Scientist",
+        "agent_traits": "Analytical, Curious",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "2"
+    },
+    "19": {
+        "agent_name": "Agent_19",
+        "agent_age": "42",
+        "agent_job": "Musician",
+        "agent_traits": "Passionate, Creative",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "3"
+    },
+    "20": {
+        "agent_name": "Agent_20",
+        "agent_age": "30",
+        "agent_job": "Actor",
+        "agent_traits": "Charismatic, Bold",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "2"
+    },
+    "21": {
+        "agent_name": "Agent_21",
+        "agent_age": "45",
+        "agent_job": "Accountant",
+        "agent_traits": "Meticulous, Trustworthy",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "1"
+    },
+    "22": {
+        "agent_name": "Agent_22",
+        "agent_age": "38",
+        "agent_job": "Economist",
+        "agent_traits": "Analytical, Reserved",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    },
+    "23": {
+        "agent_name": "Agent_23",
+        "agent_age": "34",
+        "agent_job": "Nurse",
+        "agent_traits": "Caring, Patient",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "2"
+    },
+    "24": {
+        "agent_name": "Agent_24",
+        "agent_age": "28",
+        "agent_job": "Journalist",
+        "agent_traits": "Inquisitive, Bold",
+        "agent_rumors_acc": "1",
+        "agent_rumors_spread": "3"
+    },
+    "25": {
+        "agent_name": "Agent_25",
+        "agent_age": "42",
+        "agent_job": "Consultant",
+        "agent_traits": "Strategic, Persuasive",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "1"
+    },
+    "26": {
+        "agent_name": "Agent_26",
+        "agent_age": "36",
+        "agent_job": "Chef",
+        "agent_traits": "Creative, Perfectionist",
+        "agent_rumors_acc": "2",
+        "agent_rumors_spread": "3"
+    },
+    "27": {
+        "agent_name": "Agent_27",
+        "agent_age": "53",
+        "agent_job": "Teacher",
+        "agent_traits": "Knowledgeable, Compassionate",
+        "agent_rumors_acc": "3",
+        "agent_rumors_spread": "1"
+    },
+    "28": {
+        "agent_name": "Agent_28",
+        "agent_age": "39",
+        "agent_job": "Engineer",
+        "agent_traits": "Practical, Analytical",
+        "agent_rumors_acc": "1",
+        "agent_rumors_spread": "2"
+    },
+    "29": {
+        "agent_name": "Agent_29",
+        "agent_age": "25",
+        "agent_job": "Graphic Designer",
+        "agent_traits": "Creative, Meticulous",
+        "agent_rumors_acc": "4",
+        "agent_rumors_spread": "3"
+    }
+}
